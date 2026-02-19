@@ -1,10 +1,11 @@
-# Privacy Policy
+# opiqo Kitty Privacy Policy
+<img width="512" height="512" alt="list" src="https://github.com/user-attachments/assets/e37ffa61-18db-4ca3-9349-7d2fdbeafdaa" />
 
 **Last updated: February 19, 2026**
 
 ## Overview
 
-Opiqo Kitty is committed to protecting your privacy. This Privacy Policy explains our data collection practices for the Opiqo Kitty application.
+This Privacy Policy explains our data collection practices for the Opiqo Kitty application. We don't collect any. I have no use for your data.
 
 ## Data Collection
 
